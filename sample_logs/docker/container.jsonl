@@ -1,0 +1,4 @@
+{"log":"INFO Starting demo API\n","stream":"stdout","time":"2026-06-12T10:00:00.123456789+01:00"}
+{"log":"[ERROR] database pool: connection refused at db.example.test:5432\n","stream":"stderr","time":"2026-06-12T10:00:01.123456789+01:00"}
+{"log":"Database connected on retry\n","stream":"stdout","time":"2026-06-12T10:00:02.123456789+01:00"}
+{"log":"Periodic diagnostic output\n","stream":"stderr","time":"2026-06-12T10:00:03.123456789+01:00"}

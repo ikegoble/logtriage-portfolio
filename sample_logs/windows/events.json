@@ -1,0 +1,72 @@
+[
+  {
+    "TimeCreated": "2026-06-12T09:00:00.0000000Z",
+    "MachineName": "dc01.example.test",
+    "ProviderName": "Microsoft-Windows-Security-Auditing",
+    "Id": 4624,
+    "Level": 0,
+    "LevelDisplayName": "Information",
+    "LogName": "Security",
+    "Message": "An account was successfully logged on. Account Name: demo-user."
+  },
+  {
+    "TimeCreated": "2026-06-12T09:00:01.0000000Z",
+    "MachineName": "dc01.example.test",
+    "ProviderName": "Microsoft-Windows-Security-Auditing",
+    "Id": 4625,
+    "Level": 0,
+    "LevelDisplayName": "Information",
+    "LogName": "Security",
+    "Message": "Logon attempt rejected for demo-user."
+  },
+  {
+    "TimeCreated": "2026-06-12T09:00:02.0000000Z",
+    "MachineName": "dc01.example.test",
+    "ProviderName": "Service Control Manager",
+    "Id": 7000,
+    "Level": 2,
+    "LevelDisplayName": "Error",
+    "LogName": "System",
+    "Message": "The Demo Agent service failed to start. Access is denied."
+  },
+  {
+    "TimeCreated": "2026-06-12T09:00:03.0000000Z",
+    "MachineName": "dc01.example.test",
+    "ProviderName": "Service Control Manager",
+    "Id": 7031,
+    "Level": 2,
+    "LevelDisplayName": "Error",
+    "LogName": "System",
+    "Message": "The Demo Worker service terminated unexpectedly."
+  },
+  {
+    "TimeCreated": "2026-06-12T09:00:04.0000000Z",
+    "MachineName": "dc01.example.test",
+    "ProviderName": "Microsoft-Windows-DNS-Client",
+    "Id": 1014,
+    "Level": 3,
+    "LevelDisplayName": "Warning",
+    "LogName": "System",
+    "Message": "Name resolution for app.example.test timed out."
+  },
+  {
+    "TimeCreated": "2026-06-12T09:00:05.0000000Z",
+    "MachineName": "dc01.example.test",
+    "ProviderName": "Microsoft-Windows-ActiveDirectory_DomainService",
+    "Id": 2042,
+    "Level": 2,
+    "LevelDisplayName": "Error",
+    "LogName": "Directory Service",
+    "Message": "Inbound replication has stopped because the partner exceeded the tombstone lifetime."
+  },
+  {
+    "TimeCreated": "2026-06-12T09:00:06.0000000Z",
+    "MachineName": "dc01.example.test",
+    "ProviderName": "Service Control Manager",
+    "Id": 7036,
+    "Level": 4,
+    "LevelDisplayName": "Information",
+    "LogName": "System",
+    "Message": "The Demo Agent service entered the running state."
+  }
+]

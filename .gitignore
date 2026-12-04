@@ -1,0 +1,28 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+credentials/
+credentials.json
+secrets/
+secrets.json
+*.pem
+*.key
+*.pfx
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keep real exports in these private directories
+private_logs/
+logs/
+reports/
+*.evtx
+*.log
+*.jsonl
+!sample_logs/**/*.log
+!sample_logs/**/*.jsonl

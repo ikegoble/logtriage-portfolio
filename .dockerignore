@@ -1,0 +1,10 @@
+**
+!requirements.txt
+!src/
+!src/**
+!sql/
+!sql/**
+!sample_logs/
+!sample_logs/**
+**/__pycache__/
+**/*.py[cod]

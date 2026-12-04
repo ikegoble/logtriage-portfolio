@@ -1,0 +1,12 @@
+{"__REALTIME_TIMESTAMP":"1781254800000000","_HOSTNAME":"vm.example.test","_SYSTEMD_UNIT":"systemd-networkd.service","PRIORITY":"6","MESSAGE":"ens18: Gained carrier"}
+{"__REALTIME_TIMESTAMP":"1781254801000000","_HOSTNAME":"vm.example.test","_SYSTEMD_UNIT":"ssh.service","PRIORITY":"6","MESSAGE":"Accepted publickey for demo from 192.0.2.20 port 50110 ssh2"}
+{"__REALTIME_TIMESTAMP":"1781254802000000","_HOSTNAME":"vm.example.test","_SYSTEMD_UNIT":"ssh.service","PRIORITY":"4","MESSAGE":"Failed password for invalid user demo from 192.0.2.21 port 50122 ssh2"}
+{"__REALTIME_TIMESTAMP":"1781254803000000","_HOSTNAME":"vm.example.test","_SYSTEMD_UNIT":"init.scope","UNIT":"nginx.service","PRIORITY":"6","MESSAGE":"Starting nginx.service - A high performance web server..."}
+{"__REALTIME_TIMESTAMP":"1781254804000000","_HOSTNAME":"vm.example.test","_SYSTEMD_UNIT":"nginx.service","PRIORITY":"3","MESSAGE":"nginx: [emerg] open() /etc/nginx/tls/demo.key failed (13: Permission denied)"}
+{"__REALTIME_TIMESTAMP":"1781254805000000","_HOSTNAME":"vm.example.test","_SYSTEMD_UNIT":"init.scope","UNIT":"nginx.service","PRIORITY":"3","MESSAGE":"Failed to start nginx.service - A high performance web server."}
+{"__REALTIME_TIMESTAMP":"1781254810000000","_HOSTNAME":"vm.example.test","PRIORITY":"6","SYSLOG_IDENTIFIER":"backup","MESSAGE":"Writing daily archive to /var/backups/demo.tar"}
+{"__REALTIME_TIMESTAMP":"1781254811000000","_HOSTNAME":"vm.example.test","SYSLOG_IDENTIFIER":"backup","MESSAGE":"write /var/backups/demo.tar: No space left on device"}
+{"__REALTIME_TIMESTAMP":"1781254812000000","_HOSTNAME":"vm.example.test","SYSLOG_IDENTIFIER":"healthcheck","MESSAGE":"curl: (7) Network is unreachable"}
+{"__REALTIME_TIMESTAMP":"1781254813000000","_HOSTNAME":"vm.example.test","_SYSTEMD_UNIT":"systemd-networkd.service","PRIORITY":"6","MESSAGE":"ens18: Configured static route"}
+{"__REALTIME_TIMESTAMP":"1781254814000000","_HOSTNAME":"vm.example.test","SYSLOG_IDENTIFIER":"healthcheck","PRIORITY":"6","MESSAGE":"Probe returned HTTP 200"}
+{"__REALTIME_TIMESTAMP":"1781254815000000","_HOSTNAME":"vm.example.test","_SYSTEMD_UNIT":"systemd-timesyncd.service","PRIORITY":"6","MESSAGE":"Clock synchronized with time.example.test"}

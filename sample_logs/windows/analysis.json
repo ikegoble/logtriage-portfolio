@@ -1,0 +1,57 @@
+{
+  "status": "analyzed",
+  "model": "gemini-3.5-flash-lite",
+  "evidence": [
+    {
+      "id": 1,
+      "source_type": "windows",
+      "timestamp": "2026-06-12T09:00:00+00:00",
+      "hostname": "[HOST_1]",
+      "service": "Microsoft-Windows-Security-Auditing",
+      "severity": "unknown",
+      "event_id": 4624,
+      "match_reason": null,
+      "message": "An account was successfully logged on. Account Name: [USER_1]"
+    },
+    {
+      "id": 2,
+      "source_type": "windows",
+      "timestamp": "2026-06-12T09:00:01+00:00",
+      "hostname": "[HOST_1]",
+      "service": "Microsoft-Windows-Security-Auditing",
+      "severity": "unknown",
+      "event_id": 4625,
+      "match_reason": "windows event ID 4625",
+      "message": "Logon attempt rejected for [USER_1]"
+    },
+    {
+      "id": 3,
+      "source_type": "windows",
+      "timestamp": "2026-06-12T09:00:02+00:00",
+      "hostname": "[HOST_1]",
+      "service": "Service Control Manager",
+      "severity": "error",
+      "event_id": 7000,
+      "match_reason": "windows event ID 7000",
+      "message": "The Demo Agent service failed to start. Access is denied."
+    }
+  ],
+  "report": {
+    "summary": "A Windows service failed to start and a separate logon attempt was rejected.",
+    "severity": "medium",
+    "likely_causes": [
+      {
+        "description": "The Demo Agent service account may lack a required permission.",
+        "evidence_ids": [3]
+      }
+    ],
+    "recommendations": [
+      "Review the account the Demo Agent service runs under and its required permissions.",
+      "Check the failed logon's status code and review surrounding authentication events."
+    ],
+    "uncertainties": [
+      "The log does not specify which permission the service lacked.",
+      "The service's impact and the reason for the rejected logon are unknown."
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+2026-06-12T09:00:00.000000000Z INFO Starting demo web application
+2026-06-12T09:00:01.000000000Z [INFO] Configuration loaded
+2026-06-12T09:00:02.000000000Z database pool: connection refused at db.example.test:5432
+2026-06-12T09:00:03.000000000Z INFO Retrying initialization
+2026-06-12T09:00:04.000000000Z bind 0.0.0.0:8080: address already in use
+2026-06-12T09:00:05.000000000Z missing required environment variable DEMO_DATABASE_URL
+2026-06-12T09:00:06.123456789Z unhandled exception in startup worker
+2026-06-12T09:00:07.000000000Z worker exited after OOMKilled notification
+2026-06-12T09:00:08.000000000Z {"level":"warn","message":"Restart limit approaching"}
+2026-06-12T09:00:09.000000000Z INFO Serving traffic on port 8080

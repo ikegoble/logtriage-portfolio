@@ -1,0 +1,50 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: logtriage
+      POSTGRES_USER: logtriage
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}"
+    ports:
+      - "127.0.0.1:${LOGTRIAGE_DB_PORT:-5433}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - type: bind
+        source: ./sql/schema.sql
+        target: /docker-entrypoint-initdb.d/10-schema.sql
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "logtriage", "-d", "logtriage"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+      start_period: 5s
+
+  app:
+    image: logtriage:local
+    build: .
+    profiles: ["cli"]
+    depends_on:
+      db:
+        condition: service_healthy
+    user: "${LOGTRIAGE_UID:-1000}:${LOGTRIAGE_GID:-1000}"
+    environment:
+      DATABASE_URL: postgresql://logtriage@db:5432/logtriage
+      PGPASSWORD: "${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}"
+      GEMINI_API_KEY: "${GEMINI_API_KEY:-}"
+      GEMINI_MODEL: "${GEMINI_MODEL:-gemini-3.5-flash-lite}"
+    volumes:
+      - type: bind
+        source: ./private_logs
+        target: /app/private_logs
+        read_only: true
+        bind:
+          create_host_path: false
+
+volumes:
+  postgres_data:
+    external: true
+    name: "${LOGTRIAGE_DB_VOLUME:-logtriage-postgres-data}"

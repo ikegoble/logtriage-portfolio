@@ -1,0 +1,4 @@
+2026-06-12T09:00:03.000000+0000 vm.example.test systemd[1]: Starting nginx.service - A high performance web server...
+2026-06-12T09:00:04.000000+0000 vm.example.test nginx[451]: [emerg] open() /etc/nginx/tls/demo.key failed (13: Permission denied)
+2026-06-12T09:00:05.000000+0000 vm.example.test systemd[1]: Failed to start nginx.service - A high performance web server.
+2026-06-12T09:00:06.000000+0000 vm.example.test sshd[473]: Accepted publickey for demo from 192.0.2.20 port 50130 ssh2
